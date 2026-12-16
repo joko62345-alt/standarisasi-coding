@@ -33,7 +33,7 @@ npm run format:check
 | User.js         | 100%       | 100%     | 100%      | 100%  |
 | ShoppingCart.js | 100%       | 100%     | 100%      | 100%  |
 
-Total: 27 test (9 untuk `User`, 18 untuk `ShoppingCart`), semuanya passing.
+Total: 32 test (9 untuk `User`, 19 untuk `ShoppingCart`, 4 untuk validasi input), semuanya passing.
 
 ## Struktur
 
